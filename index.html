@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elevate Labs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">
+            <span class="symbol">▲</span>
+            Elevate<span>Labs.</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#services" class="nav-button">Get Started</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <button class="hero-arrow left" id="previous">❮</button>
+
+    <div class="hero-content">
+        <span class="tagline">Welcome to Elevate Labs</span>
+
+        <h1>
+            Build Your Skills.<br>
+            Elevate Your <span>Future.</span>
+        </h1>
+
+        <p>
+            Learn. Build. Grow. Turn your ideas into reality
+            with Elevate Labs.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#services" class="primary-btn">
+                Explore More →
+            </a>
+
+            <button class="outline-btn" id="watchVideo">
+                ▶ Watch Video
+            </button>
+        </div>
+    </div>
+
+ <!-- SLIDER -->
+<div class="slider" id="gallery">
+
+    <div class="slides">
+        <div class="slide active">
+        <video class="hero-video" autoplay muted loop playsinline controls>
+            <source src="ShortClip.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+        <div class="slide-caption">Our Journey</div>
+
+        </div>
+
+        <div class="slide">
+            <img src="building.jpg" alt="Elevate Labs">
+            <div class="slide-caption">Welcome to Elevate Labs</div>
+        </div>
+    </div>
+
+</div>
+
+<button class="hero-arrow right" id="next">❯</button>
+
+<div class="slider-dots">
+    <button class="dot active" aria-label="Slide 1"></button>
+    <button class="dot" aria-label="Slide 2"></button>
+</div>
+
+</section>
+
+
+<!-- SERVICES AND ABOUT -->
+<section class="main-content" id="services">
+
+    <div class="services">
+        <div class="section-heading">
+            <span></span> Our Services
+        </div>
+
+        <h2>What We Offer</h2>
+
+        <div class="service-cards">
+
+            <div class="card">
+                <div class="card-icon">🎓</div>
+                <h3>Learn New Skills</h3>
+                <p>Gain in-demand skills with expert guidance.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">💻</div>
+                <h3>Build Projects</h3>
+                <p>Turn knowledge into real-world projects.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🚀</div>
+                <h3>Grow Your Career</h3>
+                <p>Get opportunities and achieve your goals.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ABOUT CARD -->
+    <div class="about" id="about">
+
+        <div class="about-text">
+            <span class="about-label">- About Us</span>
+
+            <h2>About Elevate Labs</h2>
+
+            <p>
+                We are passionate about learning,
+                innovation and growth. Join us on a
+                journey to build a better future.
+            </p>
+
+            <a href="#contact" class="primary-btn">
+                Learn More →
+            </a>
+        </div>
+
+        <img src="building.jpg" alt="Elevate Labs building">
+
+    </div>
+
+</section>
+
+<!-- VIDEO POPUP -->
+<div class="video-modal" id="videoModal">
+    <div class="video-box">
+        <button id="closeVideo" class="close-video">×</button>
+
+        <video id="introVideo" controls playsinline>
+        <source src="ShortClip.mp4" type="video/mp4">
+        Your browser does not support video.
+        </video>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer id="contact">
+
+    <a href="#home" class="logo">
+        <span class="symbol">▲</span>
+        Elevate<span>Labs.</span>
+    </a>
+
+    <div class="footer-message">
+        Learn Today. Lead Tomorrow.
+    </div>
+
+    <div class="social-links">
+        <a href="https://www.linkedin.com/" target="_blank">in</a>
+        <a href="https://www.instagram.com/" target="_blank">◎</a>
+        <a href="https://github.com/" target="_blank">●</a>
+        <a href="https://www.youtube.com/" target="_blank">▶</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 Elevate Labs. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
